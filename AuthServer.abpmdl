@@ -1,0 +1,108 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.6",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/25/2025 11:05:03 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "AuthServer.Application": {
+      "path": "src/AuthServer.Application/AuthServer.Application.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.Application.Tests": {
+      "path": "test/AuthServer.Application.Tests/AuthServer.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "AuthServer.Domain.Shared": {
+      "path": "src/AuthServer.Domain.Shared/AuthServer.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.Application.Contracts": {
+      "path": "src/AuthServer.Application.Contracts/AuthServer.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.HttpApi": {
+      "path": "src/AuthServer.HttpApi/AuthServer.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.HttpApi.Client": {
+      "path": "src/AuthServer.HttpApi.Client/AuthServer.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.EntityFrameworkCore.Tests": {
+      "path": "test/AuthServer.EntityFrameworkCore.Tests/AuthServer.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "AuthServer.EntityFrameworkCore": {
+      "path": "src/AuthServer.EntityFrameworkCore/AuthServer.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.TestBase": {
+      "path": "test/AuthServer.TestBase/AuthServer.TestBase.abppkg",
+      "folder": "test"
+    },
+    "AuthServer.Domain.Tests": {
+      "path": "test/AuthServer.Domain.Tests/AuthServer.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "AuthServer.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/AuthServer.HttpApi.Client.ConsoleTestApp/AuthServer.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "AuthServer.DbMigrator": {
+      "path": "src/AuthServer.DbMigrator/AuthServer.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.HttpApi.Host": {
+      "path": "src/AuthServer.HttpApi.Host/AuthServer.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "AuthServer.Domain": {
+      "path": "src/AuthServer.Domain/AuthServer.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
